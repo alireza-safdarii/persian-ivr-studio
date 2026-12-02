@@ -6,7 +6,7 @@
     <title>استودیوی صدای تلفنی پارس | Persian IVR Studio — تولید صدای استاندارد تلفن گویا</title>
     <meta
       name="description"
-      content="سامانه رایگان و سمت کاربر تبدیل متن فارسی به صدای استاندارد تلفن گویا (PCM 16-bit 8000Hz Mono WAV) با هوش مصنوعی Gemini، شبیه‌ساز خط تلفن G.711، اعراب‌گذاری کسره اضافه و معمار دیال‌پلن برای Asterisk، Issabel و FreePBX."
+      content="معرفی سامانه رایگان و سمت کاربر تبدیل متن فارسی به صدای استاندارد تلفن گویا (PCM 16-bit 8000Hz Mono WAV) با هوش مصنوعی Gemini، شبیه‌ساز خط تلفن G.711، اعراب‌گذاری کسره اضافه و معمار دیال‌پلن برای Asterisk، Issabel و FreePBX."
     />
     <meta
       name="keywords"
@@ -85,10 +85,8 @@
 
           <nav class="desktop-nav" aria-label="منوی اصلی">
             <a href="#features" class="nav-link">امکانات</a>
-            <a href="#playground" class="nav-link">شبیه‌ساز زنده</a>
             <a href="#tour" class="nav-link">محیط برنامه</a>
-            <a href="#voices" class="nav-link">۳۰ گوینده</a>
-            <a href="#workflow" class="nav-link">راهنما و Asterisk</a>
+            <a href="#workflow" class="nav-link">راهنمای سریع</a>
             <a href="#faq" class="nav-link">سوالات متداول</a>
           </nav>
 
@@ -138,11 +136,10 @@
         <div id="mobileDrawer" class="mobile-drawer" aria-label="منوی موبایل">
           <div class="mobile-drawer-links">
             <a href="#features">امکانات و قابلیت‌ها</a>
-            <a href="#playground">شبیه‌ساز زنده خط تلفن (G.711)</a>
             <a href="#tour">تصاویر محیط استودیو و معمار تماس</a>
-            <a href="#voices">بانک ۳۰ گوینده رسمی Gemini</a>
             <a href="#workflow">آموزش استفاده و اسکریپت PBX</a>
             <a href="#faq">سوالات متداول</a>
+            <a href="https://ivr.alirezasafdari.ir/studio" target="_blank" rel="noopener noreferrer">اجرای آنلاین استودیو</a>
             <a href="https://github.com/alireza-safdarii/persian-ivr-studio" target="_blank" rel="noopener noreferrer">مخزن GitHub پروژه</a>
           </div>
         </div>
@@ -172,7 +169,7 @@
               <p class="hero-subtitle">
                 متن‌های سازمانی خود را با اعراب‌گذاری دقیق کسره اضافه، لحن طبیعی و خروجی استاندارد
                 <code>PCM 16-bit, 8000Hz Mono WAV</code>
-                تولید کنید؛ کیفیت واقعی را با شبیه‌ساز خط تلفن <strong>G.711</strong> تست کنید و مستقیم در
+                تولید کنید؛ کیفیت واقعی را با شبیه‌ساز خط تلفن <strong>G.711</strong> بسنجید و مستقیم در
                 <strong>Issabel</strong>، <strong>Asterisk</strong> و <strong>FreePBX</strong> بارگذاری نمایید.
               </p>
 
@@ -189,22 +186,16 @@
                   <span>اجرای آنلاین استودیو</span>
                 </a>
 
-                <a href="#playground" class="btn btn-slate btn-lg">
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M10 8h4" /><path d="M12 21v-9" /><path d="M12 8V3" />
-                    <path d="M17 16h4" /><path d="M19 12V3" /><path d="M19 21v-5" />
-                    <path d="M3 14h4" /><path d="M5 10V3" /><path d="M5 21v-7" />
-                  </svg>
-                  <span>تست فیلتر خط تلفن (G.711)</span>
-                </a>
-
                 <a
                   href="https://github.com/alireza-safdarii/persian-ivr-studio"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="btn btn-ghost btn-lg"
+                  class="btn btn-slate btn-lg"
                 >
-                  <span>مشاهده کد در گیت‌هاب</span>
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12Z" />
+                  </svg>
+                  <span>مشاهده سورس در گیت‌هاب</span>
                 </a>
               </div>
 
@@ -219,8 +210,8 @@
               </div>
             </div>
 
-            <!-- Interactive Hero Player Card -->
-            <div id="heroPlayer" class="studio-window">
+            <!-- Hero Visual Showcase -->
+            <div class="studio-window">
               <div class="studio-window-bar">
                 <div class="window-dots" aria-hidden="true">
                   <span class="window-dot dot-rose"></span>
@@ -228,112 +219,17 @@
                   <span class="window-dot dot-emerald"></span>
                 </div>
                 <span class="window-url ltr">https://ivr.alirezasafdari.ir/studio</span>
-                <span class="badge-pill badge-emerald" style="font-size: 0.66rem; padding: 0.14rem 0.55rem;">پخش‌کننده مخابراتی</span>
+                <span class="badge-pill badge-emerald" style="font-size: 0.66rem; padding: 0.14rem 0.55rem;">نمای محیط استودیو</span>
               </div>
 
               <div class="studio-window-body">
-                <div class="player-head">
-                  <div class="player-title-group">
-                    <div class="icon-box-emerald">
-                      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M16.247 7.761a6 6 0 0 1 0 8.478" />
-                        <path d="M19.075 4.933a10 10 0 0 1 0 14.134" />
-                        <path d="M4.925 19.067a10 10 0 0 1 0-14.134" />
-                        <path d="M7.753 16.239a6 6 0 0 1 0-8.478" />
-                        <circle cx="12" cy="12" r="2" />
-                      </svg>
-                    </div>
-                    <div>
-                      <h2 class="player-title">خروجی صدای گوینده IVR</h2>
-                      <div class="player-meta">
-                        <span>گوینده: <strong id="heroVoiceLabel">Kore</strong></span>
-                        <span>•</span>
-                        <span id="heroVoiceGender">زن</span>
-                        <span>•</span>
-                        <span id="heroVoiceStyle">قاطع</span>
-                        <span>•</span>
-                        <span class="font-mono" dir="ltr">PCM 16-bit, 8000Hz WAV</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  <div class="player-tools">
-                    <button
-                      type="button"
-                      id="g711ToggleBtn"
-                      class="btn-filter"
-                      aria-pressed="false"
-                      title="شبیه‌سازی پهنای باند خطوط تلفن PSTN و کدک G.711 (300Hz-3.4kHz)"
-                    >
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M10 8h4" /><path d="M12 21v-9" /><path d="M12 8V3" />
-                        <path d="M17 16h4" /><path d="M19 12V3" /><path d="M19 21v-5" />
-                        <path d="M3 14h4" /><path d="M5 10V3" /><path d="M5 21v-7" />
-                      </svg>
-                      <span>فیلتر خط تلفن (G.711)</span>
-                    </button>
-
-                    <button type="button" id="downloadDemoWavBtn" class="btn btn-slate" style="padding: 0.42rem 0.72rem; font-size: 0.75rem;">
-                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M12 15V3" />
-                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
-                        <path d="m7 10 5 5 5-5" />
-                      </svg>
-                      <span>دریافت فایل WAV</span>
-                    </button>
-                  </div>
-                </div>
-
-                <div class="waveform-box">
-                  <canvas id="waveformCanvas" class="waveform-canvas" width="640" height="64" aria-label="نمایشگر موج صوتی ۴۸ ستونی"></canvas>
-                </div>
-
-                <div class="scrubber-wrap">
-                  <input
-                    id="audioScrubber"
-                    type="range"
-                    min="0"
-                    max="3"
-                    step="0.01"
-                    value="0"
-                    class="range-slider"
-                    aria-label="نوار زمان پیش‌نمایش صوتی"
+                <div class="hero-shot-wrap">
+                  <img
+                    src="./assets/studio.png"
+                    alt="نمای کلی محیط استودیوی صدای تلفنی پارس"
+                    class="zoomable-img"
+                    data-caption="محیط استودیوی ضبط صدای تلفنی پارس — پخش‌کننده 8000Hz WAV، فیلتر G.711 و انتخاب گوینده"
                   />
-                  <div class="scrubber-times">
-                    <span id="currentTimeLabel">۰:۰۰</span>
-                    <span id="totalTimeLabel">۰:۰۳</span>
-                  </div>
-                </div>
-
-                <div class="player-controls">
-                  <div class="controls-left">
-                    <button type="button" id="playDemoBtn" class="play-btn" aria-label="پخش پیش‌نمایش مخابراتی">
-                      <svg id="playIcon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-                        <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
-                      </svg>
-                      <svg id="pauseIcon" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display: none;">
-                        <rect x="14" y="3" width="5" height="18" rx="1" />
-                        <rect x="5" y="3" width="5" height="18" rx="1" />
-                      </svg>
-                    </button>
-
-                    <button type="button" id="restartDemoBtn" class="restart-btn" aria-label="پخش مجدد از ابتدا" title="پخش مجدد از ابتدا">
-                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                        <path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
-                        <path d="M3 3v5h5" />
-                      </svg>
-                    </button>
-
-                    <div class="speed-group" role="group" aria-label="سرعت پخش">
-                      <button type="button" class="speed-btn" data-speed="0.8">0.8x</button>
-                      <button type="button" class="speed-btn active" data-speed="1">1x</button>
-                      <button type="button" class="speed-btn" data-speed="1.2">1.2x</button>
-                    </div>
-                  </div>
-
-                  <div id="heroActivePrompt" class="active-prompt-chip">
-                    متن فعال: «برای تماسهای اضطراری، لطفاً شماره داخلی را وارد کنید...»
-                  </div>
                 </div>
 
                 <div class="hero-stats-row">
@@ -394,7 +290,7 @@
         <div class="container">
           <div class="section-header">
             <span class="section-kicker kicker-emerald">مهندسی‌شده برای زیرساخت‌های تلفنی ایران</span>
-            <h2 class="section-title">تمام ابزارهای لازم برای ساخت پیام‌های حرفه‌ای IVR در یک صفحه</h2>
+            <h2 class="section-title">تمام ابزارهای موردنیاز برای پیام‌های حرفه‌ای IVR</h2>
             <p class="section-desc">
               از تنظیم دقیق کسره اضافه و مکث‌های طبیعی فارسی تا شبیه‌سازی باند فرکانسی تلفن شهری و خروجی مستقیم ۸ کیلوهرتز مونو بدون نیاز به نرم‌افزارهای جانبی.
             </p>
@@ -414,9 +310,9 @@
               </div>
               <h3>خروجی استاندارد مخابراتی آماده آپلود</h3>
               <p>
-                فایل صوتی ۲۴ کیلوهرتزی خروجی هوش مصنوعی به‌صورت خودکار داخل مرورگر به فرمت
+                تبدیل خودکار نرخ نمونه‌برداری به
                 <strong dir="ltr" class="font-mono" style="color: var(--emerald-300);">PCM 16-bit, 8000Hz Mono WAV</strong>
-                تبدیل می‌شود تا بدون خطای فرمت در System Recordings ایزابل، FreePBX و استریسک بارگذاری شود.
+                در مرورگر؛ آماده آپلود مستقیم در System Recordings ایزابل، FreePBX و استریسک.
               </p>
             </article>
 
@@ -433,7 +329,7 @@
               </div>
               <h3>شبیه‌ساز واقعی خط تلفن (PSTN / G.711)</h3>
               <p>
-                با یک کلیک فیلتر میان‌گذر Web Audio API روی صدا اعمال می‌شود تا دقیقاً بشنوید صدای گوینده پشت گوشی تلفن ثابت و خط شهری چگونه شنیده می‌شود و از تداخل فرکانسی جلوگیری کنید.
+                پخش صدا از فیلتر میان‌گذر مخابراتی با Web Audio API تا کیفیت و وضوح گوینده را دقیقاً مشابه پشت خط تلفن شهری بررسی کنید.
               </p>
             </article>
 
@@ -450,9 +346,9 @@
               </div>
               <h3>۳۰ گوینده خانم و آقا با کنترل سبک لحن</h3>
               <p>
-                دسترسی به ۱۴ گوینده خانم و ۱۶ گوینده آقا از جمله صداهای پرکاربرد
+                ۱۴ صدای خانم و ۱۶ صدای آقا از جمله
                 <span class="font-mono">Kore</span>، <span class="font-mono">Zephyr</span> و <span class="font-mono">Aoede</span>
-                همراه با فیلد تخصصی <span class="font-mono">Speech Metadata Style</span> برای تعیین لحن آرام، رسمی یا صمیمی.
+                همراه با تنظیم <span class="font-mono">Speech Metadata Style</span> برای لحن رسمی، آرام یا صمیمی.
               </p>
             </article>
 
@@ -469,7 +365,7 @@
               </div>
               <h3>کنترل کسره اضافه، مکث و تنفس طبیعی</h3>
               <p>
-                درج سریع علامت <strong>کسره اضافه « ِ»</strong> برای جلوگیری از اشتباه‌خوانی ترکیب‌هایی مثل «تلفن همراهِ همکارِ»، کامای ۲۵۰ میلی‌ثانیه‌ای، نقطه ۶۰۰ میلی‌ثانیه‌ای و تگ تنفس <span class="font-mono">&lt;breath&gt;</span>.
+                درج سریع <strong>کسره اضافه « ِ»</strong> برای جلوگیری از اشتباه‌خوانی ترکیب‌های اضافی، کاما، نقطه و تگ تنفس <span class="font-mono">&lt;breath&gt;</span>.
               </p>
             </article>
 
@@ -482,11 +378,11 @@
                     <path d="M12 2v2" /><path d="M12 20v2" /><path d="M2 12h2" /><path d="M20 12h2" />
                   </svg>
                 </div>
-                <span class="feature-tag">AI Call Architect</span>
+                <span class="feature-tag" dir="ltr">AI Call Architect</span>
               </div>
               <h3>معمار هوشمند سناریو و ماتریس Dialplan</h3>
               <p>
-                تحلیل بار شناختی تماس‌گیرنده (به‌ویژه در تماس‌های اضطراری)، اعراب‌گذاری خودکار متن، ارائه راهنمای فونتیک، امتیاز شفافیت پیام و تولید جدول مسیریابی کلیدهای DTMF.
+                تحلیل بار شناختی تماس‌گیرنده، اعراب‌گذاری خودکار متن، ارائه راهنمای فونتیک و تولید جدول مسیریابی کلیدهای DTMF.
               </p>
             </article>
 
@@ -498,147 +394,26 @@
                     <path d="M7 11V7a5 5 0 0 1 10 0v4" />
                   </svg>
                 </div>
-                <span class="feature-tag">Zero Backend</span>
+                <span class="feature-tag" dir="ltr">Zero Backend</span>
               </div>
               <h3>معماری ۱۰۰٪ سمت کاربر و حفظ حریم خصوصی</h3>
               <p>
-                کل برنامه در یک فایل HTML اجرا می‌شود. کلید Gemini API شما صرفاً در
-                <span class="font-mono">localStorage</span> مرورگر خودتان ذخیره شده و درخواست‌ها بدون هیچ سرور واسطی مستقیماً به API رسمی گوگل ارسال می‌گردند.
+                اجرا در یک فایل HTML مستقل؛ کلید Gemini API شما صرفاً در
+                <span class="font-mono">localStorage</span> مرورگر خودتان ذخیره شده و بدون سرور واسط به گوگل متصل می‌شود.
               </p>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- Interactive Studio Playground -->
-      <section id="playground" class="section">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-kicker kicker-emerald">پیش‌نمایش تعاملی ابزار</span>
-            <h2 class="section-title">قالب‌های آماده سازمانی و تست اعراب‌گذاری را همین‌جا امتحان کنید</h2>
-            <p class="section-desc">
-              یکی از ۵ سناریوی آماده را انتخاب کنید، با دکمه‌های کمکی «کسره اضافه» و «&lt;breath&gt;» متن را ویرایش کنید، گوینده را تغییر دهید و خروجی شبیه‌ساز ۸ کیلوهرتز را با فیلتر G.711 در پخش‌کننده بالا بشنوید.
-            </p>
-          </div>
-
-          <div class="card playground-card">
-            <div class="playground-head">
-              <div class="player-title-group">
-                <div class="icon-box-emerald">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                    <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
-                    <path d="M14 2v4a2 2 0 0 0 2 2h4" />
-                    <path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" />
-                  </svg>
-                </div>
-                <div>
-                  <h3 class="player-title">ویرایشگر پیام صوتی تلفنی (IVR Prompt Sandbox)</h3>
-                  <div class="player-meta">
-                    <span>محاسبه زنده تعداد کلمات، مدت زمان تقریبی و انتخاب گوینده</span>
-                  </div>
-                </div>
-              </div>
-
-              <div style="display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;">
-                <label for="presetSelect" style="font-size: 0.78rem; color: var(--text-muted);">قالب‌های آماده:</label>
-                <select id="presetSelect" class="select-control"></select>
-              </div>
-            </div>
-
-            <div class="playground-grid">
-              <div class="editor-panel">
-                <div class="editor-label-row">
-                  <label for="promptInput">متن پیام صوتی به زبان فارسی:</label>
-                  <div class="editor-metrics">
-                    <span id="wordCountLabel">۱۹ کلمه</span>
-                    <span>•</span>
-                    <span id="estDurationLabel">مدت تقریبی: ۱۱.۵ ثانیه</span>
-                  </div>
-                </div>
-
-                <textarea
-                  id="promptInput"
-                  class="prompt-textarea"
-                  dir="rtl"
-                  placeholder="متن پیام صوتی را اینجا بنویسید..."
-                ></textarea>
-
-                <div class="toolbar-row">
-                  <div class="chip-group">
-                    <span style="font-size: 0.73rem; color: var(--text-muted);">علائم مکث و اعراب:</span>
-                    <button type="button" class="helper-chip" data-insert="، " title="مکث کوتاه ۲۵۰ میلی‌ثانیه">کاما «،»</button>
-                    <button type="button" class="helper-chip" data-insert=". " title="مکث کامل ۶۰۰ میلی‌ثانیه">نقطه «.»</button>
-                    <button type="button" class="helper-chip ezafeh" data-insert="ِ" title="کسره اضافه برای ترکیب‌های اضافی">کسره اضافه « ِ»</button>
-                    <button type="button" class="helper-chip breath" data-insert=" <breath> " title="تنفس طبیعی انسانی">&lt;breath&gt;</button>
-                  </div>
-                </div>
-
-                <div>
-                  <label for="styleInput" style="display: block; font-size: 0.78rem; color: var(--text-body); margin-bottom: 0.4rem;">
-                    سبک گویش <span class="ltr font-mono" style="font-size: 0.72rem; color: var(--text-muted);">(Speech Metadata Style)</span>
-                  </label>
-                  <input
-                    id="styleInput"
-                    type="text"
-                    class="style-input ltr"
-                    placeholder="Warm, gentle, and professional female voice suitable for a corporate IVR system..."
-                  />
-                </div>
-
-                <div class="sim-notice">
-                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0; margin-top: 2px;" aria-hidden="true">
-                    <circle cx="12" cy="12" r="10" />
-                    <line x1="12" x2="12" y1="8" y2="12" />
-                    <line x1="12" x2="12.01" y1="16" y2="16" />
-                  </svg>
-                  <div>
-                    <strong>نکته پیش‌نمایش:</strong> این صفحه برای تست سریع، بوق و موج شبیه‌ساز ۸ کیلوهرتز با فیلتر واقعی G.711 پخش می‌کند. برای تولید صدای واقعی انسانی با مدل <span class="font-mono">gemini-3.8-flash-tts</span>، وارد محیط اصلی استودیو شوید و کلید رایگان Google AI Studio خود را ثبت کنید.
-                  </div>
-                </div>
-              </div>
-
-              <div class="editor-panel">
-                <div class="editor-label-row">
-                  <span>گویندگان برگزیده برای IVR شرکتی:</span>
-                  <a href="#voices" style="color: var(--emerald-400); font-size: 0.75rem;">مشاهده تمام ۳۰ گوینده ↙</a>
-                </div>
-
-                <div id="featuredVoicesGrid" class="featured-voices-grid"></div>
-
-                <div style="display: flex; flex-wrap: wrap; gap: 0.65rem; margin-top: 0.35rem;">
-                  <button type="button" id="previewAudioActionBtn" class="btn btn-slate" style="flex: 1;">
-                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" />
-                      <path d="M16 9a5 5 0 0 1 0 6" />
-                      <path d="M19.364 18.364a9 9 0 0 0 0-12.728" />
-                    </svg>
-                    <span>پخش در شبیه‌ساز مخابراتی</span>
-                  </button>
-
-                  <a
-                    href="https://ivr.alirezasafdari.ir/studio"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    class="btn btn-emerald"
-                    style="flex: 1.2;"
-                  >
-                    <span>تولید صدای واقعی در استودیو</span>
-                  </a>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Real App Screenshots & AI Call Architect Tour -->
+      <!-- Real App Screenshots Tour -->
       <section id="tour" class="section">
         <div class="container">
           <div class="section-header">
             <span class="section-kicker kicker-amber">نمای واقعی محیط برنامه</span>
             <h2 class="section-title">دو محیط تخصصی در یک اپلیکیشن: استودیوی ضبط و معمار تماس</h2>
             <p class="section-desc">
-              تصاویر واقعی محیط کاربری در <span class="font-mono">ivr.alirezasafdari.ir/studio</span> همراه با نمونه خروجی تحلیلی معمار تماس و جدول مسیریابی کلیدها.
+              تصاویر واقعی محیط کاربری در <span class="font-mono">ivr.alirezasafdari.ir/studio</span> برای آشنایی با بخش‌های ضبط صوتی و طراحی سناریوی تماس.
             </p>
           </div>
 
@@ -698,7 +473,7 @@
                   <span class="callout-num emerald">۱</span>
                   <div>
                     <h4>ثبت امن کلید Gemini API در مرورگر</h4>
-                    <p>در نوار هدر وضعیت اتصال کلید مشخص است و با کلیک روی «ذخیره کلید» مستقیماً در حافظه مرورگر خودتان نگه‌داری می‌شود.</p>
+                    <p>کلید شما مستقیماً در <span class="font-mono">localStorage</span> مرورگر ذخیره می‌شود و بدون واسطه به API گوگل متصل می‌گردد.</p>
                   </div>
                 </div>
 
@@ -706,7 +481,7 @@
                   <span class="callout-num emerald">۲</span>
                   <div>
                     <h4>پخش‌کننده مخابراتی و فیلتر خط تلفن (G.711)</h4>
-                    <p>موج صوتی تعاملی، تغییر سرعت پخش (۰.۸x تا ۱.۲x)، فعال‌سازی باند ۳۰۰ هرتز تا ۳.۴ کیلوهرتز و دانلود مستقیم فایل <span class="font-mono">ivr_audio_8khz.wav</span>.</p>
+                    <p>تغییر سرعت پخش (۰.۸x تا ۱.۲x)، فعال‌سازی باند ۳۰۰ هرتز تا ۳.۴ کیلوهرتز و دانلود فایل <span class="font-mono">ivr_audio_8khz.wav</span>.</p>
                   </div>
                 </div>
 
@@ -714,15 +489,15 @@
                   <span class="callout-num emerald">۳</span>
                   <div>
                     <h4>ویرایشگر فارسی با ابزار کسره اضافه و قالب‌های آماده</h4>
-                    <p>تخمین زنده مدت پیام بر حسب ثانیه، درج سریع « ِ» و <span class="font-mono">&lt;breath&gt;</span> و سوئیچ یک‌کلیکی به معمار تماس.</p>
+                    <p>۵ سناریوی آماده سازمانی، تخمین زنده مدت پیام، درج سریع « ِ» و تگ <span class="font-mono">&lt;breath&gt;</span>.</p>
                   </div>
                 </div>
 
                 <div class="callout-item">
                   <span class="callout-num emerald">۴</span>
                   <div>
-                    <h4>انتخاب از میان ۳۰ گوینده رسمی و تنظیم Metadata Style</h4>
-                    <p>امکان انتخاب سریع از گویندگان پیشنهادی یا لیست کامل ۳۰ صدای خانم و آقا به همراه دستورالعمل لحن گفتار.</p>
+                    <h4>انتخاب از میان ۳۰ گوینده رسمی و تنظیم لحن</h4>
+                    <p>انتخاب گوینده خانم یا آقا همراه با دستورالعمل سبک گفتار در بخش Speech Metadata Style.</p>
                   </div>
                 </div>
               </div>
@@ -759,7 +534,7 @@
                   <span class="callout-num amber">۲</span>
                   <div>
                     <h4>تحلیل استدلالی با مدل <span class="font-mono">gemini-3.8-flash</span></h4>
-                    <p>تولید خودکار نسخه اعراب‌گذاری‌شده متن، راهنمای واج‌شناسی (Phonetic Guide) و توصیه مهندسی سیستم تلفنی.</p>
+                    <p>تولید نسخه اعراب‌گذاری‌شده متن، راهنمای واج‌شناسی (Phonetic Guide)، امتیاز شفافیت و ماتریس کلیدهای DTMF.</p>
                   </div>
                 </div>
 
@@ -767,139 +542,12 @@
                   <span class="callout-num amber">۳</span>
                   <div>
                     <h4>انتقال یک‌کلیکی به استودیوی ضبط</h4>
-                    <p>پس از بررسی متن اصلاح‌شده با اعراب، دکمه «اعمال به استودیوی ضبط» متن را مستقیم وارد ویرایشگر صوتی می‌کند.</p>
+                    <p>با زدن «اعمال به استودیوی ضبط»، متن اصلاح‌شده همراه با اعراب دقیق مستقیم وارد ویرایشگر صوتی می‌شود.</p>
                   </div>
                 </div>
               </div>
             </div>
-
-            <!-- Sample AI Call Architect Output -->
-            <div class="architect-output-card">
-              <div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem;">
-                <div style="display: flex; align-items: center; gap: 0.65rem;">
-                  <div class="icon-box-amber">
-                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                      <path d="M4 22h14a2 2 0 0 0 2-2V7l-5-5H6a2 2 0 0 0-2 2v4" />
-                      <path d="M14 2v4a2 2 0 0 0 2 2h4" />
-                      <path d="m3 15 2 2 4-4" />
-                    </svg>
-                  </div>
-                  <div>
-                    <h3 class="player-title">نمونه خروجی «معمار سناریوی تلفنی»</h3>
-                    <span class="player-meta">تحلیل ساختاریافته تماس و اعراب‌گذاری کسره اضافه</span>
-                  </div>
-                </div>
-                <span id="architectOutputBadge" class="badge-pill badge-amber font-mono">Emergency IVR Output</span>
-              </div>
-
-              <div id="architectScenarioTabs" class="architect-scenario-tabs" role="tablist" aria-label="انتخاب سناریوی نمونه معمار تماس">
-                <button type="button" class="architect-scenario-pill active" data-arch-scenario="emergency" role="tab" aria-selected="true">تماس اضطراری و ارجاع سریع</button>
-                <button type="button" class="architect-scenario-pill" data-arch-scenario="corporate" role="tab" aria-selected="false">منوی چندسطحی شعب و واحدها</button>
-                <button type="button" class="architect-scenario-pill" data-arch-scenario="queue" role="tab" aria-selected="false">کاهش استرس و صف انتظار</button>
-              </div>
-
-              <div class="ezafeh-box">
-                <div style="font-size: 0.78rem; color: var(--amber-300); font-weight: 700;">
-                  متن بهینه‌شده با اعراب‌گذاری دقیق کسره اضافه <span class="ltr font-mono">(Ezafeh Marking)</span>
-                </div>
-                <p id="architectScriptText" class="ezafeh-script">
-                  برای تماس‌های اضطراری، لطفاً شمارهٔ داخلی را وارد کنید، تا به تلفنِ همراهِ همکارِ موردِ نظر تماس گرفته شود.
-                </p>
-                <div id="architectPhoneticText" class="phonetic-box">
-                  Phonetic / Stress Guide: Barāye tamāshāye eżterārī, lotfan shomāreye dākhelī rā vāred konīd, tā be telefone hamrāhe hamkāre mowrede nazar tamās gerefte shavad.
-                </div>
-              </div>
-
-              <div class="metrics-4">
-                <div class="metric-box">
-                  <div class="metric-label">سرعت و ریتم گویندگی</div>
-                  <p id="architectPacing" class="metric-val">آرام و یکنواخت (۱۱۰ کلمه در دقیقه)</p>
-                </div>
-                <div class="metric-box">
-                  <div class="metric-label">امتیاز شفافیت تلفنی</div>
-                  <p id="architectClarity" class="metric-val highlight">۹۷٪</p>
-                </div>
-                <div class="metric-box">
-                  <div class="metric-label">بار شناختی تماس‌گیرنده</div>
-                  <p id="architectLoad" class="metric-val">بسیار کم — بهینه برای شرایط تنش و اورژانس</p>
-                </div>
-                <div class="metric-box">
-                  <div class="metric-label">نقاط مکث پیشنهادی</div>
-                  <p id="architectPauses" class="metric-val">مکث‌های طبیعی پس از حروف ربط و علائم نگارشی</p>
-                </div>
-              </div>
-
-              <div class="dtmf-table-wrap">
-                <div style="font-size: 0.8rem; font-weight: 700; color: var(--text-primary); margin-bottom: 0.65rem;">
-                  ماتریس کلیدهای سانترال و دیاگرام مسیریابی <span class="ltr font-mono" style="font-size: 0.74rem; color: var(--text-muted);">(Asterisk / PBX Dialplan)</span>
-                </div>
-                <table class="dtmf-table">
-                  <thead>
-                    <tr>
-                      <th>کلید DTMF</th>
-                      <th>اقدام و انتقال مکالمه</th>
-                    </tr>
-                  </thead>
-                  <tbody id="architectDtmfBody">
-                    <tr>
-                      <td class="dtmf-key">۱۰۱</td>
-                      <td>فوروارد خودکار به همراه مدیر بحران</td>
-                    </tr>
-                    <tr>
-                      <td class="dtmf-key">۱۰۲</td>
-                      <td>فوروارد خودکار به سرپرست زیرساخت</td>
-                    </tr>
-                    <tr>
-                      <td class="dtmf-key">۲۰۴</td>
-                      <td>فوروارد خودکار به پزشک کشیک</td>
-                    </tr>
-                    <tr>
-                      <td class="dtmf-key">صفر</td>
-                      <td>اتصال فوری به دیسپاچینگ مرکزی</td>
-                    </tr>
-                  </tbody>
-                </table>
-              </div>
-
-              <div class="recommendation-box">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--amber-400); flex-shrink: 0; margin-top: 2px;" aria-hidden="true">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10" />
-                  <path d="m9 12 2 2 4-4" />
-                </svg>
-                <div>
-                  <h4>توصیه مهندسی سیستم‌های تلفنی شرکتی</h4>
-                  <p id="architectRecommendation">
-                    در تماس‌های اضطراری، کلید اتصال مستقیم (مانند صفر) و راهنمای وارد کردن شماره داخلی را پیش از توضیحات اضافی بیان کنید و نرخ نمونه‌برداری خروجی را روی ۸ کیلوهرتز مونو با فیلتر G.711 بسنجید.
-                  </p>
-                </div>
-              </div>
-            </div>
           </div>
-        </div>
-      </section>
-
-      <!-- Full 30 Voices Catalog -->
-      <section id="voices" class="section">
-        <div class="container">
-          <div class="section-header">
-            <span class="section-kicker kicker-emerald">فهرست کامل گویندگان رسمی</span>
-            <h2 class="section-title">بانک ۳۰ گوینده Gemini با سبک‌های متنوع فارسی</h2>
-            <p class="section-desc">
-              برای منوهای رسمی و آرام، گویندگان <span class="font-mono">Kore</span>، <span class="font-mono">Zephyr</span> و <span class="font-mono">Aoede</span> پیشنهاد می‌شوند؛ روی هر گوینده کلیک کنید تا در شبیه‌ساز بالا انتخاب شود.
-            </p>
-          </div>
-
-          <div class="voice-filter-bar">
-            <div class="filter-pills" role="group" aria-label="فیلتر گویندگان">
-              <button type="button" class="filter-pill active" data-voice-filter="all">همه گویندگان (۳۰)</button>
-              <button type="button" class="filter-pill" data-voice-filter="زن">گویندگان خانم (۱۴)</button>
-              <button type="button" class="filter-pill" data-voice-filter="مرد">گویندگان آقا (۱۶)</button>
-              <button type="button" class="filter-pill" data-voice-filter="featured">پیشنهادی IVR (۶)</button>
-            </div>
-            <span id="voiceCountStatus" style="font-size: 0.78rem; color: var(--text-muted);">نمایش ۳۰ از ۳۰ گوینده</span>
-          </div>
-
-          <div id="voicesCatalogGrid" class="voices-grid"></div>
         </div>
       </section>
 
@@ -910,7 +558,7 @@
             <span class="section-kicker kicker-emerald">راه‌اندازی در کمتر از ۲ دقیقه</span>
             <h2 class="section-title">از متن فارسی تا بارگذاری روی Issabel، Asterisk و FreePBX</h2>
             <p class="section-desc">
-              فایل دانلودشده به‌صورت پیش‌فرض آماده استفاده در System Recordings است و برای نیازهای فشرده‌سازی پیشرفته‌تر می‌توانید از اسکریپت همراه ریپازیتوری استفاده کنید.
+              فایل دانلودشده به‌صورت پیش‌فرض آماده استفاده در System Recordings است و در صورت نیاز به فرمت‌های فشرده می‌توانید از اسکریپت همراه ریپازیتوری استفاده کنید.
             </p>
           </div>
 
@@ -919,8 +567,8 @@
               <article class="step-card">
                 <div class="step-num">۱</div>
                 <div>
-                  <h3>دریافت کلید رایگان Gemini API و ذخیره در هدر</h3>
-                  <p>از طریق Google AI Studio یک کلید رایگان بسازید و آن را در کادر بالای سایت ذخیره کنید تا وضعیت به «فعال» تغییر کند.</p>
+                  <h3>دریافت کلید رایگان Gemini API و ثبت در استودیو</h3>
+                  <p>از Google AI Studio کلید رایگان بسازید و آن را در هدر اپلیکیشن استودیو ذخیره کنید.</p>
                 </div>
               </article>
 
@@ -928,15 +576,15 @@
                 <div class="step-num">۲</div>
                 <div>
                   <h3>اعراب‌گذاری و تنظیم ریتم در «معماری تماس»</h3>
-                  <p>متن سناریو را تحلیل کنید تا کسره‌های اضافه « ِ»، نقاط مکث طبیعی و جدول DTMF مناسب تماس‌گیرنده آماده شود.</p>
+                  <p>متن سناریو را تحلیل کنید تا کسره‌های اضافه « ِ»، مکث‌های طبیعی و جدول DTMF آماده شود.</p>
                 </div>
               </article>
 
               <article class="step-card">
                 <div class="step-num">۳</div>
                 <div>
-                  <h3>انتخاب گوینده، لحن و ضبط در استودیو</h3>
-                  <p>یکی از ۳۰ گوینده را انتخاب کرده و در صورت نیاز لحن دلخواه (مانند آرام و رسمی) را در بخش Speech Metadata Style بنویسید.</p>
+                  <h3>انتخاب گوینده، لحن و تولید صدای فارسی</h3>
+                  <p>یکی از ۳۰ گوینده را انتخاب کرده و در صورت نیاز سبک گفتار دلخواه را تنظیم کنید.</p>
                 </div>
               </article>
 
@@ -944,7 +592,7 @@
                 <div class="step-num">۴</div>
                 <div>
                   <h3>تست فیلتر G.711 و دانلود فایل WAV مخابراتی</h3>
-                  <p>صدا را با شبیه‌ساز خط تلفن بشنوید و فایل <span class="font-mono">ivr_audio_8khz.wav</span> را مستقیماً در سانترال شرکتی آپلود کنید.</p>
+                  <p>صدا را با شبیه‌ساز خط تلفن بررسی کرده و فایل <span class="font-mono">ivr_audio_8khz.wav</span> را روی سانترال بارگذاری کنید.</p>
                 </div>
               </article>
             </div>
@@ -1006,7 +654,7 @@
                 </svg>
               </button>
               <div class="faq-body">
-                بله؛ فایل دانلودشده دقیقاً با مشخصات <span class="font-mono">PCM 16-bit, 8000Hz, Mono WAV</span> تولید می‌شود که فرمت استاندارد و بومی بخش System Recordings در Issabel، FreePBX و Asterisk است. در صورت نیاز به فرمت‌های فشرده <span class="font-mono">.alaw</span> یا <span class="font-mono">.ulaw</span> یا <span class="font-mono">.gsm</span> نیز می‌توانید اسکریپت <span class="font-mono">scripts/convert-to-pbx.sh</span> را اجرا کنید.
+                بله؛ فایل دانلودشده دقیقاً با مشخصات <span class="font-mono">PCM 16-bit, 8000Hz, Mono WAV</span> تولید می‌شود که فرمت استاندارد و بومی بخش System Recordings در Issabel، FreePBX و Asterisk است. در صورت نیاز به فرمت‌های فشرده <span class="font-mono">.alaw</span>، <span class="font-mono">.ulaw</span> یا <span class="font-mono">.gsm</span> نیز می‌توانید اسکریپت <span class="font-mono">scripts/convert-to-pbx.sh</span> را اجرا کنید.
               </div>
             </div>
 
@@ -1018,7 +666,7 @@
                 </svg>
               </button>
               <div class="faq-body">
-                خیر؛ تمام منطق استودیو در یک فایل مستقل <span class="font-mono">index.html</span> پیاده‌سازی شده و کاملاً سمت کاربر (Client-Side) اجرا می‌شود. می‌توانید هم از نسخه آنلاین <span class="font-mono">ivr.alirezasafdari.ir/studio</span> استفاده کنید و هم فایل را مستقیم در سرور داخلی خودتان میزبانی نمایید.
+                خیر؛ تمام منطق استودیو به‌صورت کاملاً سمت کاربر (Client-Side) در مرورگر اجرا می‌شود. می‌توانید هم مستقیم از نسخه آنلاین <span class="font-mono">ivr.alirezasafdari.ir/studio</span> استفاده کنید و هم سورس آن را روی سرور داخلی خود میزبانی نمایید.
               </div>
             </div>
 
@@ -1031,18 +679,6 @@
               </button>
               <div class="faq-body">
                 تا زمانی که کلید <span class="font-mono">GEMINI_API_KEY</span> را در هدر برنامه وارد و ذخیره نکرده باشید، برنامه برای نمایش عملکرد پخش‌کننده و تست فیلتر خط تلفن در «حالت پیش‌نمایش مخابراتی» قرار دارد. به محض ثبت کلید رایگان Google AI Studio، صدای واقعی هوش مصنوعی تولید می‌شود.
-              </div>
-            </div>
-
-            <div class="faq-item">
-              <button type="button" class="faq-trigger" aria-expanded="false">
-                <span>چگونه از تلفظ نادرست ترکیب‌های اضافی فارسی در گوینده هوش مصنوعی جلوگیری کنیم؟</span>
-                <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="m6 9 6 6 6-6" />
-                </svg>
-              </button>
-              <div class="faq-body">
-                با دکمه «کسره اضافه « ِ»» در زیر ویرایشگر یا اجرای تحلیل خودکار در تب «معماری تماس»، کسره‌های حیاتی (مانند «تلفن همراهِ همکارِ») به‌دقت درج می‌شوند و همراه با تگ <span class="font-mono">&lt;breath&gt;</span> و کامای فارسی مکث‌های کاملاً طبیعی ایجاد می‌کنند.
               </div>
             </div>
 
@@ -1067,7 +703,7 @@
           <div class="cta-banner">
             <h2>آماده ساخت پیام‌های شفاف و حرفه‌ای تلفن گویا هستید؟</h2>
             <p>
-              همین حالا استودیوی آنلاین را باز کنید، متن پیام فارسی را با اعراب دقیق تنظیم کنید و خروجی استاندارد ۸ کیلوهرتزی را برای سانترال خود دانلود نمایید.
+              همین حالا وارد استودیوی آنلاین شوید، متن پیام فارسی را با اعراب دقیق تنظیم کنید و خروجی استاندارد ۸ کیلوهرتزی را برای سانترال خود دانلود نمایید.
             </p>
             <div class="cta-actions">
               <a
@@ -1076,7 +712,7 @@
                 rel="noopener noreferrer"
                 class="btn btn-emerald btn-lg"
               >
-                <span>شروع کار در استودیو</span>
+                <span>اجرای آنلاین استودیو</span>
               </a>
               <a
                 href="https://github.com/alireza-safdarii/persian-ivr-studio"
@@ -1084,7 +720,7 @@
                 rel="noopener noreferrer"
                 class="btn btn-amber btn-lg"
               >
-                <span>ستاره دادن و دریافت سورس در GitHub</span>
+                <span>دریافت سورس در GitHub</span>
               </a>
             </div>
           </div>
@@ -1118,7 +754,7 @@
           <div>
             <h3 style="margin: 0 0 0.75rem; font-size: 0.88rem; color: var(--text-primary);">پیوندهای سریع</h3>
             <ul class="footer-links">
-              <li><a href="https://ivr.alirezasafdari.ir/studio" target="_blank" rel="noopener noreferrer">اپلیکیشن آنلاین استودیو</a></li>
+              <li><a href="https://ivr.alirezasafdari.ir/studio" target="_blank" rel="noopener noreferrer">اجرای آنلاین استودیو</a></li>
               <li><a href="https://github.com/alireza-safdarii/persian-ivr-studio" target="_blank" rel="noopener noreferrer">مخزن GitHub پروژه</a></li>
               <li><a href="https://github.com/alireza-safdarii/persian-ivr-studio/blob/main/scripts/convert-to-pbx.sh" target="_blank" rel="noopener noreferrer">اسکریپت convert-to-pbx.sh</a></li>
               <li><a href="https://aistudio.google.com/api-keys" target="_blank" rel="noopener noreferrer">دریافت کلید رایگان Gemini API</a></li>
@@ -1137,7 +773,7 @@
 
         <div class="footer-bottom">
           <span>© ۲۰۲۶ Persian IVR Studio Contributors — تحت مجوز Non-Commercial License</span>
-          <span>طراحی و هم‌ترازی تم با <a href="https://ivr.alirezasafdari.ir/studio" target="_blank" rel="noopener noreferrer" style="color: var(--emerald-400);">ivr.alirezasafdari.ir/studio</a></span>
+          <span>اپلیکیشن استودیو در <a href="https://ivr.alirezasafdari.ir/studio" target="_blank" rel="noopener noreferrer" style="color: var(--emerald-400);">ivr.alirezasafdari.ir/studio</a></span>
         </div>
       </div>
     </footer>
