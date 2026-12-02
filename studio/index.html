@@ -10,46 +10,10 @@
     <meta property="og:type" content="website" />
     <meta name="robots" content="index, follow" />
     <meta property="og:locale" content="fa_IR" />
-    <link rel="preload" href="../assets/fonts/Vazirmatn-Regular.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="../assets/fonts/Vazirmatn-Bold.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="./studio.css" />
+    <link rel="stylesheet" href="https://alireza-safdarii.github.io/persian-ivr-studio/studio/studio.css" />
+    <script type="module" crossorigin src="https://alireza-safdarii.github.io/persian-ivr-studio/studio/studio-app.js"></script>
   </head>
   <body style="background:#0c0f17;color:#e2e8f0;margin:0;min-height:100vh;">
-    <div id="root">
-      <div id="studio-boot" style="min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;font-family:Vazirmatn,system-ui,sans-serif;text-align:center;padding:24px;">
-        <div style="width:42px;height:42px;border:3px solid #1e293b;border-top-color:#10b981;border-radius:50%;animation:spin 0.8s linear infinite;"></div>
-        <p style="margin:0;font-size:14px;color:#cbd5e1;">در حال بارگذاری استودیوی صدای تلفنی پارس...</p>
-      </div>
-    </div>
-    <script type="module">
-      const files = ["chunk-0.txt","chunk-1.txt","chunk-2.txt","chunk-3.txt","chunk-4.txt","chunk-5.txt","chunk-6.txt","chunk-7.txt"];
-      async function boot() {
-        try {
-          const parts = await Promise.all(
-            files.map(async (f) => {
-              const res = await fetch("./chunks/" + f, { cache: "force-cache" });
-              if (!res.ok) throw new Error("HTTP " + res.status + " (" + f + ")");
-              return await res.text();
-            })
-          );
-          const blob = new Blob([parts.join("")], { type: "text/javascript" });
-          const url = URL.createObjectURL(blob);
-          try {
-            await import(url);
-          } finally {
-            URL.revokeObjectURL(url);
-          }
-        } catch (err) {
-          const el = document.getElementById("studio-boot");
-          if (el) {
-            el.innerHTML =
-              '<p style="color:#fda4af;font-size:14px;margin:0;">خطا در بارگذاری ماژول‌های استودیو: ' +
-              String(err.message || err) +
-              '</p><button onclick="location.reload()" style="margin-top:8px;padding:8px 18px;border-radius:10px;border:none;background:#059669;color:#fff;font-family:inherit;font-size:13px;cursor:pointer;">تلاش مجدد</button>';
-          }
-        }
-      }
-      boot();
-    </script>
+    <div id="root"></div>
   </body>
 </html>
