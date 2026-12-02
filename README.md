@@ -4,7 +4,8 @@
 
 **سامانه هوشمند تبدیل متن به گفتار (TTS) و طراحی سناریوی تلفن گویا (IVR) به زبان فارسی با خروجی استاندارد مخابراتی (`8000Hz WAV`)**
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Run_App-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://alireza-safdarii.github.io/persian-ivr-studio/)
+[![Live App](https://img.shields.io/badge/Live_App-ivr.alirezasafdari.ir-10b981?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ivr.alirezasafdari.ir/)
+[![Landing Page](https://img.shields.io/badge/Landing_Page-GitHub_Pages-0d9488?style=for-the-badge&logo=githubpages&logoColor=white)](https://alireza-safdarii.github.io/persian-ivr-studio/)
 [![Gemini AI](https://img.shields.io/badge/Powered_by-Google_Gemini_API-f59e0b?style=for-the-badge&logo=googlegemini&logoColor=white)](https://aistudio.google.com/)
 [![VoIP Ready](https://img.shields.io/badge/PBX_Ready-Asterisk_%7C_Issabel_%7C_FreePBX-3b82f6?style=for-the-badge)](#)
 [![Zero Backend](https://img.shields.io/badge/Architecture-100%25_Client--Side-64748b?style=for-the-badge)](#)
